@@ -13,6 +13,11 @@ return new class extends Migration
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
+            $table->string('nidn')->nullable();
+            $table->string('nim')->nullable();
+            $table->string('alamat')->nullable();
+            $table->date('tgl_lahir')->nullable();
+            $table->string('foto')->nullable();
             $table->string('name');
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
